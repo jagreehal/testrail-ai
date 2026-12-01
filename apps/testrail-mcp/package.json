@@ -57,15 +57,15 @@
     "zod": "^4.6.5"
   },
   "devDependencies": {
-    "@modelcontextprotocol/client": "2.1.0",
-    "@types/node": "26.6.3",
-    "@vitest/coverage-v8": "5.0.2",
-    "executable-stories-vitest": "8.9.8",
+    "@modelcontextprotocol/client": "2.4.0",
+    "@types/node": "26.6.11",
+    "@vitest/coverage-v8": "5.1.2",
+    "executable-stories-vitest": "9.0.1",
     "mcp-authz": "0.2.0",
-    "tsdown": "0.23.0",
+    "tsdown": "0.23.7",
     "tsx": "4.23.15",
     "typescript": "7.0.2",
-    "vitest": "5.0.2"
+    "vitest": "5.1.2"
   },
   "engines": {
     "node": ">=24"
