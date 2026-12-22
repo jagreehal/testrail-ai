@@ -31,16 +31,16 @@
     "lint:fix": "oxlint --type-aware --fix"
   },
   "devDependencies": {
-    "@changesets/cli": "3.0.3",
-    "@oxlint/plugins": "1.85.0",
-    "@types/node": "26.6.3",
-    "oxlint": "1.85.0",
-    "oxlint-tsgolint": "7.0.2003",
-    "prettier": "3.9.9",
-    "tsdown": "0.23.0",
-    "turbo": "2.11.4",
-    "typescript": "7.0.2",
-    "vitest": "5.0.2"
+    "@changesets/cli": "3.2.0",
+    "@oxlint/plugins": "1.98.0",
+    "@types/node": "26.6.12",
+    "oxlint": "1.98.0",
+    "oxlint-tsgolint": "7.1.2000",
+    "prettier": "3.10.3",
+    "tsdown": "0.23.11",
+    "turbo": "2.11.17",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
   },
   "engines": {
     "node": ">=24"
